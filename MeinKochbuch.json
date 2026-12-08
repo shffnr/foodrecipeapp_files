@@ -1174,6 +1174,150 @@
   },
   {
     "Id": 13,
+    "Name": "Kritharaki-Zucchinie-Feta Salat",
+    "Category": "Beilage",
+    "Duration": "50 Minuten",
+    "NumberOfPersons": "6",
+    "NumberOfQuantity": "",
+    "Optional": "",
+    "Variant": "Der Salat schmeckt warm, aber auch kalt",
+    "Tip": "",
+    "ImageName": "kritharaki_zucchinie_feta_salat.jpg",
+    "Oven": {
+      "OperatingMode": "",
+      "Temperatur": ""
+    },
+    "Ingredients": [
+      {
+        "Description": "Zutaten",
+        "Foods": [
+          {
+            "Name": "200g Kritharaki Pasta"
+          },
+          {
+            "Name": "2 große Zucchini"
+          },
+          {
+            "Name": "2 rote Zwiebeln"
+          },
+          {
+            "Name": "2 Knoblauchzehen"
+          },
+          {
+            "Name": "handvoll getrocknete Tomaten"
+          },
+          {
+            "Name": "240g bis 400g vorgekochte Kichererbsen (Menge nach belieben)"
+          },
+          {
+            "Name": "200g Feta"
+          },
+          {
+            "Name": "70g frische Petersillie"
+          },
+          {
+            "Name": "2x handvoll Cashewkrene"
+          },
+          {
+            "Name": "Saft von einer halben bis ganzen Zitrone"
+          },
+          {
+            "Name": "Italienische Kräuter"
+          },
+          {
+            "Name": "Pfeffer"
+          },
+          {
+            "Name": "Salz"
+          }
+        ]
+      }
+    ],
+    "Preparations": [
+      {
+        "Description": "Zubereitung",
+        "Steps": [
+          {
+            "Id": 1,
+            "Description": "2 Liter Wasser zum Kochen bringen, Salz dazugeben und die Kritharaki Pasta darin 10 bis 12 Minuten kochen lassen",
+            "IsSubStep": false
+          },
+          {
+            "Id": 2,
+            "Description": "Anschließend das Wasser abschütten und die Pasta in eine ausreichend große Schüssel geben",
+            "IsSubStep": false
+          },
+          {
+            "Id": 3,
+            "Description": "In der Zwischenzeit die Zucchinis waschen, vierteln und in grobe Stücke schneiden",
+            "IsSubStep": false
+          },
+          {
+            "Id": 4,
+            "Description": "Eine Pfanne mit ausreichend viel Olivenöl erhitzen und darin die Zucchinistücke scharf anbraten.",
+            "IsSubStep": false
+          },
+          {
+            "Id": 5,
+            "Description": "Zwiebeln schälen und in feine bis grobe Würfel schneiden",
+            "IsSubStep": false
+          },
+          {
+            "Id": 6,
+            "Description": "Knoblauchzehen schälen und sehr fein hacken oder pressen",
+            "IsSubStep": false
+          },
+          {
+            "Id": 7,
+            "Description": "Getrocknete Tomaten in kleine Stücke schneiden",
+            "IsSubStep": false
+          },
+          {
+            "Id": 8,
+            "Description": "Wenn die Zucchinistücke schöne Brandmuster haben, die eben geschnittenen Zutaten dazugeben und kurz mit anbraten",
+            "IsSubStep": false
+          },
+          {
+            "Id": 9,
+            "Description": "Mit den italienischen Kräutern und etwas Salz würzen",
+            "IsSubStep": false
+          },
+          {
+            "Id": 10,
+            "Description": "Alles in die Schüssel mit der Pasta geben",
+            "IsSubStep": false
+          },
+          {
+            "Id": 11,
+            "Description": "Cashewkerne in kleinere Stücke schneiden und kurz anbraten",
+            "IsSubStep": false
+          },
+          {
+            "Id": 12,
+            "Description": "Cashewkerne und abgetropfte Kichererbsen ebenfalls in die Schüssel geben",
+            "IsSubStep": false
+          },
+          {
+            "Id": 13,
+            "Description": "Petersilie waschen, fein hacken und zu den restlichen Zutaten dazugeben",
+            "IsSubStep": false
+          },
+          {
+            "Id": 14,
+            "Description": "Alles mit Salz, Pfeffer, Zitronensaft und ggf. nochmal mit italienischen Kräutern abschmecken",
+            "IsSubStep": false
+          },
+          {
+            "Id": 15,
+            "Description": "Fetakäse in kleine Stücke schneiden und erst dazugeben, wenn der Salat etwas abgekühlt ist. Ansonsten schmilzt der Käse",
+            "IsSubStep": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Id": 14,
     "Name": "Geröstete Tomatensuppe",
     "Category": "Suppe",
     "Duration": "45 Minuten",
@@ -1286,7 +1430,7 @@
     ]
   },
   {
-    "Id": 14,
+    "Id": 15,
     "Name": "Karotten-Ingwer-Kokos Suppe",
     "Category": "Suppe",
     "Duration": "50 Minuten",
@@ -1413,7 +1557,7 @@
     ]
   },
   {
-    "Id": 15,
+    "Id": 16,
     "Name": "Der perfekte Basmatireis",
     "Category": "Beilage",
     "Duration": "45 Minuten",
@@ -1485,7 +1629,7 @@
     ]
   },
   {
-    "Id": 16,
+    "Id": 17,
     "Name": "Saures Kartoffelgemüse",
     "Category": "Beilage",
     "Duration": "40 Minuten",
@@ -1605,7 +1749,7 @@
     ]
   },
   {
-    "Id": 17,
+    "Id": 18,
     "Name": "Tiroler Kartoffelgulasch",
     "Category": "Hauptgericht",
     "Duration": "50 Minuten",
@@ -1710,7 +1854,7 @@
     ]
   },
   {
-    "Id": 18,
+    "Id": 19,
     "Name": "Klassisches Ragù alla Bolognese",
     "Category": "Hauptgericht",
     "Duration": "210 Minuten",
@@ -1821,7 +1965,7 @@
     ]
   },
   {
-    "Id": 19,
+    "Id": 20,
     "Name": "Asiatisches Gulasch",
     "Category": "Hauptgericht",
     "Duration": "210 Minuten",
@@ -1949,7 +2093,7 @@
     ]
   },
   {
-    "Id": 20,
+    "Id": 21,
     "Name": "Kartoffelgratin",
     "Category": "Hauptgericht",
     "Duration": "70 Minuten",
@@ -2052,7 +2196,7 @@
     ]
   },
   {
-    "Id": 21,
+    "Id": 22,
     "Name": "Blumenkohlauflauf",
     "Category": "Hauptgericht",
     "Duration": "80 Minuten",
@@ -2160,7 +2304,7 @@
     ]
   },
   {
-    "Id": 22,
+    "Id": 23,
     "Name": "Chana Masala",
     "Category": "Hauptgericht",
     "Duration": "1 Stunde",
@@ -2286,7 +2430,7 @@
     ]
   },
   {
-    "Id": 23,
+    "Id": 24,
     "Name": "Ratatouille",
     "Category": "Beilage",
     "Duration": "1 Stunde",
@@ -2429,7 +2573,7 @@
     ]
   },
   {
-    "Id": 24,
+    "Id": 25,
     "Name": "Frikadellen",
     "Category": "Beilage",
     "Duration": "1 Stunde",
@@ -2522,7 +2666,7 @@
     ]
   },
   {
-    "Id": 25,
+    "Id": 26,
     "Name": "Enchilada",
     "Category": "Hauptgericht",
     "Duration": "70 Minuten",
@@ -2672,7 +2816,7 @@
     ]
   },
   {
-    "Id": 26,
+    "Id": 27,
     "Name": "Ají de Gallina",
     "Category": "Hauptgericht",
     "Duration": "1 Stunde",
@@ -2791,7 +2935,7 @@
     ]
   },
   {
-    "Id": 27,
+    "Id": 28,
     "Name": "Saftige Lasagne",
     "Category": "Hauptgericht",
     "Duration": "2 Stunden",
@@ -3025,7 +3169,7 @@
     ]
   },
   {
-    "Id": 28,
+    "Id": 29,
     "Name": "Hühnerburger mit Kartoffelspalten",
     "Category": "Hauptgericht",
     "Duration": "90 Minuten",
@@ -3260,7 +3404,7 @@
     ]
   },
   {
-    "Id": 29,
+    "Id": 30,
     "Name": "Mousse au Chocolat",
     "Category": "Dessert",
     "Duration": "25 Stunden",
@@ -3349,7 +3493,7 @@
     ]
   },
   {
-    "Id": 30,
+    "Id": 31,
     "Name": "Tiramisu",
     "Category": "Dessert",
     "Duration": "6 Stunden",
@@ -3458,7 +3602,7 @@
     ]
   },
   {
-    "Id": 31,
+    "Id": 32,
     "Name": "Dunkles Schokoladeneis (1 Liter)",
     "Category": "Dessert",
     "Duration": "20 Stunden",
@@ -3542,7 +3686,7 @@
     ]
   },
   {
-    "Id": 32,
+    "Id": 33,
     "Name": "Mango-Joghurt-Eis (1 Liter)",
     "Category": "Dessert",
     "Duration": "20 Stunden",
@@ -3629,7 +3773,7 @@
     ]
   },
   {
-    "Id": 33,
+    "Id": 34,
     "Name": "Schoko-Soufflé",
     "Category": "Dessert",
     "Duration": "13 Stunden",
@@ -3722,7 +3866,7 @@
     ]
   },
   {
-    "Id": 34,
+    "Id": 35,
     "Name": "Baguette",
     "Category": "Backen",
     "Duration": "2,5 Stunden",
@@ -3807,7 +3951,7 @@
     ]
   },
   {
-    "Id": 35,
+    "Id": 36,
     "Name": "Knoblauch Kräuter Käsebrötchen",
     "Category": "Backen",
     "Duration": "16 Stunden",
@@ -3991,7 +4135,7 @@
     ]
   },
   {
-    "Id": 36,
+    "Id": 37,
     "Name": "Fladenbrot",
     "Category": "Backen",
     "Duration": "24 Stunden",
@@ -4175,7 +4319,7 @@
     ]
   },
   {
-    "Id": 37,
+    "Id": 38,
     "Name": "Mediterrane Ciabattas",
     "Category": "Backen",
     "Duration": "17 Stunden",
@@ -4312,7 +4456,7 @@
     ]
   },
   {
-    "Id": 38,
+    "Id": 39,
     "Name": "24 Stunden Pizzateig",
     "Category": "Backen",
     "Duration": "24 Stunden",
@@ -4490,7 +4634,7 @@
     ]
   },
   {
-    "Id": 39,
+    "Id": 40,
     "Name": "Pizzateig mit Biga",
     "Category": "Backen",
     "Duration": "23 Stunden",
@@ -4679,7 +4823,7 @@
     ]
   },
   {
-    "Id": 40,
+    "Id": 41,
     "Name": "Pizzateig New York Style",
     "Category": "Backen",
     "Duration": "25 Stunden",
@@ -4827,7 +4971,7 @@
     ]
   },
   {
-    "Id": 41,
+    "Id": 42,
     "Name": "Russischer Zupfkuchen",
     "Category": "Backen",
     "Duration": "90 Minuten",
@@ -4964,7 +5108,7 @@
     ]
   },
   {
-    "Id": 42,
+    "Id": 43,
     "Name": "Zitronenschnecken",
     "Category": "Backen",
     "Duration": "5 Stunden",
@@ -5147,7 +5291,7 @@
     ]
   },
   {
-    "Id": 43,
+    "Id": 44,
     "Name": "Mohnschnecken",
     "Category": "Backen",
     "Duration": "5 Stunden",
@@ -5336,7 +5480,7 @@
     ]
   },
   {
-    "Id": 44,
+    "Id": 45,
     "Name": "Brownie",
     "Category": "Backen",
     "Duration": "40 Minuten",
