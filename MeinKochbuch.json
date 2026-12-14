@@ -2936,6 +2936,24 @@
   },
   {
     "Id": 28,
+    "Name": "Butter Chicken",
+    "Category": "Hauptgericht",
+    "Duration": "2 Stunden 30 Minuten",
+    "NumberOfPersons": "4",
+    "NumberOfQuantity": "",
+    "Optional": "",
+    "Variant": "",
+    "Tip": "Mit Reis servieren",
+    "ImageName": "butter_chicken.jpg",
+    "Oven": {
+      "OperatingMode": "",
+      "Temperatur": ""
+    },
+    "Ingredients": [],
+    "Preparations": []
+  },
+  {
+    "Id": 29,
     "Name": "Saftige Lasagne",
     "Category": "Hauptgericht",
     "Duration": "2 Stunden",
@@ -3169,7 +3187,7 @@
     ]
   },
   {
-    "Id": 29,
+    "Id": 30,
     "Name": "Hühnerburger mit Kartoffelspalten",
     "Category": "Hauptgericht",
     "Duration": "90 Minuten",
@@ -3404,7 +3422,7 @@
     ]
   },
   {
-    "Id": 30,
+    "Id": 31,
     "Name": "Mousse au Chocolat",
     "Category": "Dessert",
     "Duration": "25 Stunden",
@@ -3493,7 +3511,7 @@
     ]
   },
   {
-    "Id": 31,
+    "Id": 32,
     "Name": "Tiramisu",
     "Category": "Dessert",
     "Duration": "6 Stunden",
@@ -3602,7 +3620,7 @@
     ]
   },
   {
-    "Id": 32,
+    "Id": 33,
     "Name": "Dunkles Schokoladeneis (1 Liter)",
     "Category": "Dessert",
     "Duration": "20 Stunden",
@@ -3686,7 +3704,7 @@
     ]
   },
   {
-    "Id": 33,
+    "Id": 34,
     "Name": "Mango-Joghurt-Eis (1 Liter)",
     "Category": "Dessert",
     "Duration": "20 Stunden",
@@ -3773,7 +3791,7 @@
     ]
   },
   {
-    "Id": 34,
+    "Id": 35,
     "Name": "Schoko-Soufflé",
     "Category": "Dessert",
     "Duration": "13 Stunden",
@@ -3781,33 +3799,36 @@
     "NumberOfQuantity": "",
     "Optional": "Mit Vanilleeis und Himbersauce servieren",
     "Variant": "",
-    "Tip": "",
+    "Tip": "Der teig lässt sich vorbereiten. Hierzu den Tag abgedeckt mit einer Alufolie in den Kühlschrank geben. 30 bis 40 Minuten vor dem Backen aus dem Kühlschrank holen. Backdauer im Ofen hier acht Minuten.",
     "ImageName": "schokosouffle.jpg",
     "Oven": {
-      "OperatingMode": "Umluft",
-      "Temperatur": "180°C"
+      "OperatingMode": "Ober-/Unterhitze",
+      "Temperatur": "220°C"
     },
     "Ingredients": [
       {
         "Description": "Zutaten",
         "Foods": [
           {
+            "Name": "120g ungesalzene Butter"
+          },
+          {
+            "Name": "10g Butter zum Einfetten"
+          },
+          {
+            "Name": "180g Zartbitterschokolade (ideal 70 %)"
+          },
+          {
             "Name": "4 Eier"
           },
           {
-            "Name": "80g Zucker"
-          },
-          {
-            "Name": "80g Mehl"
-          },
-          {
-            "Name": "90g 70%-ige Edelbitter-Schokolade"
-          },
-          {
-            "Name": "100g Butter"
+            "Name": "40g Zucker"
           },
           {
             "Name": "Prise Salz"
+          },
+          {
+            "Name": "2 EL Mehl"
           }
         ]
       }
@@ -3818,47 +3839,42 @@
         "Steps": [
           {
             "Id": 1,
-            "Description": "Schokolade im Wasserbad schmelzen",
+            "Description": "Sechs Förmchen mit Butter fetten und mit etwas Mehl ausstäuben. Überschüssiges abklopfen",
             "IsSubStep": false
           },
           {
             "Id": 2,
-            "Description": "In der Zwischenzeit 2 Eier in Eigelb und Eiweis trennen (nur Eigelb wird benötigt)",
+            "Description": "Butter und Schokolade im Wasserbad schmelzen und etwas abkühlen lassen",
             "IsSubStep": false
           },
           {
             "Id": 3,
-            "Description": "Restliche Eier mit Eigelb, Salz und Zucker schaumig schlagen",
+            "Description": "In der Zwischenzeit zwei Eier in Eigelb und Eiweis trennen. Hier wird nur das Eigelb benötigt",
             "IsSubStep": false
           },
           {
             "Id": 4,
-            "Description": "Butter würfeln und unter geschmolzenen Schokolade rühren",
+            "Description": "Restlichen Eier mit dem Eigelb, Salz und Zucker hell aufschlagen",
             "IsSubStep": false
           },
           {
             "Id": 5,
-            "Description": "Masse zum Eier-Gemisch geben und unterziehen",
+            "Description": "Schokoladenmischung unterheben",
             "IsSubStep": false
           },
           {
             "Id": 6,
-            "Description": "Mehl sieben und zur Masse geben",
+            "Description": "Auf die Förmchen verteilen",
             "IsSubStep": false
           },
           {
             "Id": 7,
-            "Description": "Förmchen mit Butter fetten und mit etwas Mehl ausstäuben",
+            "Description": "Sieben Minuten backen, bis die Ränder fest und die Mitte noch leicht wackelig ist",
             "IsSubStep": false
           },
           {
             "Id": 8,
-            "Description": "Förmchen zu 2/3 mit der Soufflémasse füllen und für 12 Stunden ins Gefierfach stellen",
-            "IsSubStep": false
-          },
-          {
-            "Id": 9,
-            "Description": "Vor dem Servieren für 12 Minuten in den vorgeheizten Ofen geben",
+            "Description": "Ein bis zwei Minuten ruhen lassen und anschließend stürzen",
             "IsSubStep": false
           }
         ]
@@ -3866,7 +3882,7 @@
     ]
   },
   {
-    "Id": 35,
+    "Id": 36,
     "Name": "Baguette",
     "Category": "Backen",
     "Duration": "2,5 Stunden",
@@ -3951,7 +3967,7 @@
     ]
   },
   {
-    "Id": 36,
+    "Id": 37,
     "Name": "Knoblauch Kräuter Käsebrötchen",
     "Category": "Backen",
     "Duration": "16 Stunden",
@@ -4135,7 +4151,7 @@
     ]
   },
   {
-    "Id": 37,
+    "Id": 38,
     "Name": "Fladenbrot",
     "Category": "Backen",
     "Duration": "24 Stunden",
@@ -4319,7 +4335,7 @@
     ]
   },
   {
-    "Id": 38,
+    "Id": 39,
     "Name": "Mediterrane Ciabattas",
     "Category": "Backen",
     "Duration": "17 Stunden",
@@ -4456,7 +4472,7 @@
     ]
   },
   {
-    "Id": 39,
+    "Id": 40,
     "Name": "24 Stunden Pizzateig",
     "Category": "Backen",
     "Duration": "24 Stunden",
@@ -4634,7 +4650,7 @@
     ]
   },
   {
-    "Id": 40,
+    "Id": 41,
     "Name": "Pizzateig mit Biga",
     "Category": "Backen",
     "Duration": "23 Stunden",
@@ -4823,7 +4839,7 @@
     ]
   },
   {
-    "Id": 41,
+    "Id": 42,
     "Name": "Pizzateig New York Style",
     "Category": "Backen",
     "Duration": "25 Stunden",
@@ -4971,7 +4987,7 @@
     ]
   },
   {
-    "Id": 42,
+    "Id": 43,
     "Name": "Russischer Zupfkuchen",
     "Category": "Backen",
     "Duration": "90 Minuten",
@@ -5108,7 +5124,7 @@
     ]
   },
   {
-    "Id": 43,
+    "Id": 44,
     "Name": "Zitronenschnecken",
     "Category": "Backen",
     "Duration": "5 Stunden",
@@ -5291,7 +5307,7 @@
     ]
   },
   {
-    "Id": 44,
+    "Id": 45,
     "Name": "Mohnschnecken",
     "Category": "Backen",
     "Duration": "5 Stunden",
@@ -5480,7 +5496,7 @@
     ]
   },
   {
-    "Id": 45,
+    "Id": 46,
     "Name": "Brownie",
     "Category": "Backen",
     "Duration": "40 Minuten",
