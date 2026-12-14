@@ -2949,8 +2949,118 @@
       "OperatingMode": "",
       "Temperatur": ""
     },
-    "Ingredients": [],
-    "Preparations": []
+    "Ingredients": [
+      {
+        "Description": "Zutaten Ingwer-Knoblauch-Paste",
+        "Foods": [
+          {
+            "Name": "50g Ingwer"
+          },
+          {
+            "Name": "50g Knoblauch"
+          },
+          {
+            "Name": "Schuss Öl"
+          },
+          {
+            "Name": "Prise Salz"
+          }
+        ]
+      },
+      {
+        "Description": "Zutaten Hähnchen",
+        "Foods": [
+          {
+            "Name": "750g entbeinte Hähnchenschenkel"
+          },
+          {
+            "Name": "3 EL griechischer Joghurt"
+          },
+          {
+            "Name": "2 EL Ingwer-Knoblauch-Paste"
+          },
+          {
+            "Name": "1,5 EL Kashmiri-Chilipulver"
+          },
+          {
+            "Name": "1 EL gemahlener Koriander"
+          },
+          {
+            "Name": "1 TL Garam Masala"
+          },
+          {
+            "Name": "1 TL gemahlener Kreuzkümmel"
+          },
+          {
+            "Name": "0,5 TL gemahlener Kurkuma"
+          },
+          {
+            "Name": "1 EL Zitronensaft"
+          },
+          {
+            "Name": "4 EL Öl"
+          },
+          {
+            "Name": "1 EL Butter"
+          },
+          {
+            "Name": "1,5 EL Bockshornkleeblätter (Kasuri Methi)"
+          }
+        ]
+      }
+    ],
+    "Preparations": [
+      {
+        "Description": "Zubereitung Ingwer-Knoblauch-Paste",
+        "Steps": [
+          {
+            "Id": 1,
+            "Description": "Ingwer schälen und in kleinere Stücke schneiden",
+            "IsSubStep": false
+          },
+          {
+            "Id": 2,
+            "Description": "Knoblauch schälen und halbieren. Ggf. den grünen Struck entfernen",
+            "IsSubStep": false
+          },
+          {
+            "Id": 3,
+            "Description": "Alles zusammen in einen Mixer mit einem Schuss Öl und einer Prise Salz geben und zu einer Paste mixen. Alternativ geht es auch mit einem Mörser",
+            "IsSubStep": false
+          }
+        ]
+      },
+      {
+        "Description": "Zubereitung Hähnchen",
+        "Steps": [
+          {
+            "Id": 1,
+            "Description": "Hähnchenschenkel waschen, trocken tupfen und in mundgerechte Stücke schneiden",
+            "IsSubStep": false
+          },
+          {
+            "Id": 2,
+            "Description": "In eine Schüssel alle Zutaten bis auf das Öl, Butter und Bockshornkleeblätter geben und das Fleisch kräftig mit den Zutaten marinieren",
+            "IsSubStep": false
+          },
+          {
+            "Id": 3,
+            "Description": "Das Fleisch für mindestens eine Stunde im Kühlschrank ziehen lassen. Besser über Nacht",
+            "IsSubStep": false
+          },
+          {
+            "Id": 4,
+            "Description": "In einer heißen Pfanne mit Öl und Butter das Fleisch stück für Stück knusprig anbraten. Das Fleisch soll nur angebrante Stellen bekommen und nicht durchgebraten werden",
+            "IsSubStep": false
+          },
+          {
+            "Id": 5,
+            "Description": "Das Fleisch in eine Schüssel geben und beiseitestellen",
+            "IsSubStep": false
+          }
+        ]
+      }
+    ]
   },
   {
     "Id": 29,
