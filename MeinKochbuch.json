@@ -3205,11 +3205,6 @@
             "Id": 6,
             "Description": "Für 10 Minuten bei niedriger bis mittlerer Temperatur unter regelmäßigem Rühren garen lassen",
             "IsSubStep": false
-          },
-          {
-            "Id": 7,
-            "Description": "",
-            "IsSubStep": false
           }
         ]
       },
