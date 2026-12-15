@@ -3143,7 +3143,92 @@
         "Steps": [
           {
             "Id": 1,
+            "Description": "Zwiebeln schälen und grob hacken",
+            "IsSubStep": false
+          },
+          {
+            "Id": 2,
+            "Description": "In derselben Pfanne, wie das angebrantene Fleisch, das Öl und die Butter erhitzen",
+            "IsSubStep": false
+          },
+          {
+            "Id": 3,
+            "Description": "Die Zwiebeln weich garen",
+            "IsSubStep": false
+          },
+          {
+            "Id": 4,
+            "Description": "Karadmonkapseln anrücken und zusammen mit einem Lorbeerblatt und der Ingwer-Knoblauch-Paste mit anbraten",
+            "IsSubStep": false
+          },
+          {
+            "Id": 5,
+            "Description": "Tomaten, Cashewkerne, gemahlene Gewürze, Sahne und Salz hinzufügen. Etwas Wasser dazugeben und mit einem Deckel ca. 15 bis 20 Minuten köcheln lassen, bis das Fett sich absetzt",
+            "IsSubStep": false
+          },
+          {
+            "Id": 6,
+            "Description": "Lorbeerblatt und Karadmonkapseln entfernen und etwas abkühlen lassen",
+            "IsSubStep": false
+          }
+        ]
+      },
+      {
+        "Description": "Zubereitung Gewürzrösten",
+        "Steps": [
+          {
+            "Id": 1,
+            "Description": "In einem Topf Butter und Öl bei mittlerer Temperatur erhitzen",
+            "IsSubStep": false
+          },
+          {
+            "Id": 2,
+            "Description": "Ingwer-Knoblauch-Paste einrühren und kurz anbraten bis der scharfe Geruch verfliegt",
+            "IsSubStep": false
+          },
+          {
+            "Id": 3,
+            "Description": "Kashmiri-Chilipulver einrühren, kurz warten und anschließend den Honig dazugeben",
+            "IsSubStep": false
+          },
+          {
+            "Id": 4,
+            "Description": "Den Ansatz zusammen mit der Makhani-Sauce fein mixen und anschließend durch ein Sieb wieder in die Pfanne gießen. Sollte der Ansatz im Sieb etwas zu fest sein, dann etwas Wasser dazugeben und alles fest durchdrücken",
+            "IsSubStep": false
+          },
+          {
+            "Id": 5,
+            "Description": "Sauce mit Zucker abschmecken. Sollte sie zu dickflüssig sein, dann etwas Wasser dazugeben. Sie sollte aber weiterhin dickflüssig sein",
+            "IsSubStep": false
+          },
+          {
+            "Id": 6,
+            "Description": "Für 10 Minuten bei niedriger bis mittlerer Temperatur unter regelmäßigem Rühren garen lassen",
+            "IsSubStep": false
+          },
+          {
+            "Id": 7,
             "Description": "",
+            "IsSubStep": false
+          }
+        ]
+      },
+      {
+        "Description": "Zubereitung Servieren",
+        "Steps": [
+          {
+            "Id": 1,
+            "Description": "Hähnchenfleisch mit Kasuri Methi (zwischen den Händen flach zerreiben) zu der Sauce geben und nochmal fünf bis sieben Minuten bei niedriger Temperatur garen lassen",
+            "IsSubStep": false
+          },
+          {
+            "Id": 2,
+            "Description": "Butter einrühren, die Pfanne vom Herd nehmen und ca. 5 Minuten ruhen lassen",
+            "IsSubStep": false
+          },
+          {
+            "Id": 3,
+            "Description": "Vor dem Servieren mit etwas Sahne spiralförmig garnieren. Optional hier nochmal Kasuri Methi auf die Sauce geben",
             "IsSubStep": false
           }
         ]
